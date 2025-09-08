@@ -17,7 +17,7 @@ img {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
-    grid-template-rows: 2fr;
+    grid-auto-rows: 300px;
     margin-block: 20px;
     margin-left: 20px;
     margin-right: 20px;
